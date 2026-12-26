@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use BW-MAXCUT-PRISM or its 71 Stanford Gset spin certificates, please cite this work."
+title: "BW-MAXCUT-PRISM: Clean-Room Native C++20 Riemannian BM-SDP, O(1)-Bucket Breakout Local Search, Spin-Glass Domain-Wall Ejection Chains, and Z2 Memetic Path-Relinking on All 71 Official Stanford Gset Graphs"
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd (https://bespokeworks.ai)"
+date-released: 2026-12-26
+license: MIT
+url: "https://bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-MAXCUT-PRISM"
